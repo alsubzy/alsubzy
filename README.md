@@ -90,6 +90,25 @@ I value **engineering depth over framework collecting**, and **verified outcomes
 
 Claude Code · OpenAI Codex · Cursor · Antigravity
 
+## GitHub Activity & Metrics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alsubzy&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub account statistics for alsubzy" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=alsubzy&hide_border=true&theme=transparent" alt="GitHub contribution streak for alsubzy" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alsubzy&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph for alsubzy" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/alsubzy?label=Followers&style=flat-square&logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/alsubzy?label=Stars%20on%20profile%20repository&style=flat-square&logo=github" alt="Stars on profile repository" />
+  <img src="https://img.shields.io/github/last-commit/alsubzy/alsubzy?label=Profile%20README%20updated&style=flat-square&logo=github" alt="Last profile README update" />
+</p>
+
+<sub>These visuals are generated from GitHub activity and may be temporarily unavailable if a third-party stats service is down. No contribution totals or achievement numbers are manually asserted here.</sub>
+
 ## Selected Work
 
 ### Sifora — AI Workforce Platform
