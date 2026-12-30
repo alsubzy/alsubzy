@@ -95,26 +95,29 @@ Claude Code · OpenAI Codex · Cursor · Antigravity
 ## GitHub Activity & Engineering Metrics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=alsubzy&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="Live GitHub statistics: commits, stars, issues and pull requests" />
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=alsubzy&hide_border=true&theme=transparent" alt="Live GitHub contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alsubzy&theme=github_dark" width="100%" alt="GitHub profile summary and contribution activity" />
 </p>
 
 <p align="center">
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alsubzy&layout=compact&langs_count=10&hide_border=true&theme=transparent" alt="Most-used programming languages across public GitHub repositories" />
-  <img height="190" src="https://github-readme-stats.vercel.app/api/pin/?username=alsubzy&repo=Sifora-AI&hide_border=true&theme=transparent" alt="Featured repository: Sifora AI" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=alsubzy&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="GitHub statistics from publicly available account activity" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=alsubzy&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alsubzy&bg_color=00000000&color=64748b&line=f97316&point=ea580c&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity over time" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alsubzy&layout=compact&langs_count=10&hide_border=true&theme=transparent" alt="Most-used programming languages in public repositories" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alsubzy&theme=github_dark" alt="Repository language distribution" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alsubzy&bg_color=00000000&color=64748b&line=f97316&point=ea580c&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/alsubzy?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=24292f" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/repos/alsubzy?label=Public%20repositories&style=for-the-badge&logo=github&logoColor=white&color=24292f" alt="Public repository count" />
   <img src="https://img.shields.io/github/last-commit/alsubzy/alsubzy?label=Profile%20updated&style=for-the-badge&logo=github&logoColor=white&color=24292f" alt="Profile README last updated" />
 </p>
 
-<sub>All counts and charts are dynamically sourced from GitHub or clearly identified third-party renderers. They reflect available public activity, may have caching delays, and are never manually inflated. Private contribution activity may not be visible.</sub>
+<sub>Metrics are generated from GitHub's available public activity and third-party renderers. They may be cached or temporarily unavailable. Private repository activity is not necessarily included; no counts, streaks, or achievements are manually fabricated.</sub>
 
 ## Selected Work
 
