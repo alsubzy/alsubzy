@@ -1,5 +1,7 @@
 <div align="center">
 
+  <img src="suber-github-profile-banner.png" width="100%" alt="Suber Abdirsak Awil — Software Engineer" />
+
 # Suber Abdirsak Awil
 
 ### Software Engineer · Full-Stack Systems · AI-Native Engineering
